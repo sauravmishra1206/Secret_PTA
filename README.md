@@ -9,6 +9,7 @@ This repository contains Apptainer resources for PTA analysis, including relevan
 ```bash
 git clone <this github>
 cd Secret_PTA
+cp /fred/oz002/users/smishra/secret/main/Secret_PTA/apptainer/apptainer_new_for_all.sif .
 ```
 
 ### 2. Build the Apptainer image
